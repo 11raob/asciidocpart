@@ -210,6 +210,12 @@ Version 0.2.0 is a functional development implementation undergoing packaging an
 
 The project is intended for eventual public release and possible submission for consideration by the KDE Kate developers.
 
+### KDE upstream proposal
+
+AsciiDoc preview support has been proposed to KDE Kate:
+
+[KDE Bugzilla #529655](https://bugs.kde.org/show_bug.cgi?id=529655)
+
 ## License
 
 The AsciiDoc KPart source is licensed under the **GNU Lesser General Public License, version 2.1 or later** (`LGPL-2.1-or-later`).
