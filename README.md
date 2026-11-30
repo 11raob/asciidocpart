@@ -107,7 +107,9 @@ patch -p1 < /path/to/asciidocpart/patches/kate-26.08.3-document-url.patch
 
 The patched Kate Document Preview plugin must then be rebuilt and made available to Kate.
 
-**Compatibility note:** KDE has also worked on upstream relative-resource handling. The applicability of this compatibility patch to later Kate releases must be checked separately. It should not be applied indiscriminately to newer source trees.
+**Compatibility note:** KDE's upstream Kate implementation already passes the original document URL to the KPart's `openStream()` method, allowing relative resources to resolve correctly. This behavior was introduced by KDE's fix for [bug 433619](https://bugs.kde.org/show_bug.cgi?id=433619).
+
+The included patch is retained solely for compatibility with unmodified Kate 26.08.3 installations that use the older synthetic `ktexteditorpreview:` URL. It is not required for Kate versions containing KDE's upstream fix and must not be applied to those versions.
 
 For unsaved documents that have never been assigned a filesystem URL, relative-resource resolution remains a limitation.
 
