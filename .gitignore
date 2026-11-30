@@ -1,0 +1,12 @@
+# CMake build artifacts
+/build/
+/cmake-build-*/
+
+# Development backups
+*.SAVE*
+*.pre-*
+
+# Editor temporary files
+*~
+*.swp
+*.swo

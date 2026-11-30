@@ -1,0 +1,20 @@
+= AsciiDoc KPart Test
+:toc:
+
+This is an *AsciiDoc* rendering test.
+
+== First Section
+
+The heading and this paragraph should appear as rendered HTML.
+
+* First item
+* Second item
+
+[source,python]
+----
+print("Hello from Asciidoctor")
+----
+
+== Origins
+
+Wolpertingers are {url-wolpertinger}[ravenous beasts].

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="text/asciidoc">
+    <comment>AsciiDoc document</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.adoc"/>
+    <glob pattern="*.asciidoc"/>
+    <glob pattern="*.ad"/>
+  </mime-type>
+</mime-info>

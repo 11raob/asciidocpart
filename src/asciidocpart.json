@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "asciidocpart",
+    "Name": "AsciiDoc Preview",
+    "Description": "AsciiDoc rendering KPart for Kate using Asciidoctor",
+    "Icon": "text-x-generic",
+    "ServiceTypes": ["KParts/ReadOnlyPart"],
+    "MimeTypes": ["text/asciidoc"],
+    "Version": "0.2.0"
+  },
+  "MimeType": "text/asciidoc;"
+}

@@ -1,0 +1,20 @@
+--- a/addons/preview/kpartview.cpp
++++ b/addons/preview/kpartview.cpp
+@@ -197,12 +197,12 @@
+     arguments.setMimeType(mimeType);
+     m_part->setArguments(arguments);
+ 
+-    // try to stream the data to avoid filesystem I/O
+-    // create url unique for this document
+-    // TODO: encode existing url instead, and for yet-to-be-stored docs some other unique id
+-    const QUrl streamUrl(QStringLiteral("ktexteditorpreview:/object/%1").arg(reinterpret_cast<quintptr>(m_document), 0, 16));
++    // Stream unsaved document content while preserving the original URL
++    // so KParts can resolve relative resources.
++    const QUrl streamUrl = m_document->url();
+     if (m_part->openStream(mimeType, streamUrl)) {
+-        qCDebug(KTEPREVIEW, "Pushing data via streaming API, url: %ls", qUtf16Printable(streamUrl.url()));
++        qCDebug(KTEPREVIEW, "Pushing data via streaming API, url: %ls",
++                qUtf16Printable(streamUrl.url()));
+         m_part->writeStream(m_document->text().toUtf8());
+         m_part->closeStream();
+ 
