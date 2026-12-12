@@ -1,0 +1,19 @@
+= AsciiDoc KPart: Relative Resource Test
+:toc:
+:imagesdir: images
+
+== Image
+
+The image below should display a small blue panel labeled *KPart image OK*.
+
+image::KPartImageOKBanner.png[KPart image test,320,90]
+
+== Included content
+
+The following section is loaded from a separate AsciiDoc file:
+
+include::snippets/origins.adoc[]
+
+== Unsaved changes
+
+Add a sentence here without saving; with Kate's automatic preview enabled it should appear.

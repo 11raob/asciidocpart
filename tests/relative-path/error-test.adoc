@@ -1,0 +1,15 @@
+= Error Handling Test
+
+== Missing Include
+
+include::snippets/nonexistent.adoc[]
+
+== Missing Image
+
+image::images/nonexistent.png[Missing test image]
+
+== Malformed Source Block
+
+[source,python]
+----
+print("This block has no closing delimiter")

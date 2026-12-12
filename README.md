@@ -204,6 +204,17 @@ The development test suite has exercised:
 
 These tests have been performed manually. Automated regression tests are a potential future enhancement.
 
+## Regression tests
+
+Manual regression tests are provided under
+[`tests/relative-path/`](tests/relative-path/).
+
+The test documents cover relative images, included AsciiDoc content,
+automatic preview of unsaved edits, and rendering diagnostics.
+
+See [Regression Test Instructions](tests/relative-path/README.md)
+for instructions and expected results.
+
 ## Project status
 
 Version 0.2.0 is a functional development implementation undergoing packaging and final validation.

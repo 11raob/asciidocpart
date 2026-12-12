@@ -1,0 +1,5 @@
+=== Origins (included)
+
+This paragraph comes from `snippets/origins.adoc`, **not** from the main file.
+
+* Include resolution: successful if this paragraph appears.
